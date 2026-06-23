@@ -27,12 +27,15 @@ Currently, I am pursuing my **B.S. in Chemical Engineering at Sungkyunkwan Unive
 ---
 
 
-## 📚 Seminar on Thesis Research
+## 📚 Research Papers
 
-| Date       | Title & Topic                                                                                         | Link  |
-|------------|-------------------------------------------------------------------------------------------------------|-------|
-| 2026-05-05 | HEALNet: Multimodal Fusion for Heterogeneous Biomedical Data                                           | [Link](https://www.youtube.com/watch?v=uvpFvf7PbEY) |
-| 2026-05-31 | MMST-Vit: Climate Change-aware Crop Yield Prediction via Multi-Modal Spatial-Temporal VT               | [Link](https://www.youtube.com/watch?v=QkwUokBqGbA) |
+### Individual
+- HEALNet: Multimodal Fusion for Heterogeneous Biomedical Data — [Link](https://www.youtube.com/watch?v=uvpFvf7PbEY)
+- MMST-Vit: Climate Change-aware Crop Yield Prediction via Multi-Modal Spatial-Temporal VT — [Link](https://www.youtube.com/watch?v=QkwUokBqGbA)
+
+### Team
+- Interpretable deep multimodal based tomato disease diagnosis and severity estimation
+- A Systematic Review On Deep Learning Techniques For Maturity Classification of Tomato Fruit On Plants
 ---
 
 
@@ -43,6 +46,11 @@ Currently, I am pursuing my **B.S. in Chemical Engineering at Sungkyunkwan Unive
 ---
 
 ## 💡 Intellectual Property
+
+### Papers
+-  TomatoDiag: Multimodal DINOv2 and TimesNet Based 3-Integrated Diagnosis System for Smart Tomato Farming
+   - 한국어: TomatoDiag: 스마트 토마토 재배를 위한 다중 모달 DINOv2 및 TimesNet 기반 3-통합 진단 시스템
+   - 제출 예정 학회: ACCV
 
 ### Program Registrations
 -  토마토 과실 성숙도 및 재배환경 통합 진단 프로그램
